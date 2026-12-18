@@ -1,0 +1,6 @@
+{
+  "name": "Vectra Atelier",
+  "description": "Futuristic 3D fashion & costume design studio with procedural PBR fabrics, parametric garment sculpting, and stitch-ready 2D CAD pattern downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
